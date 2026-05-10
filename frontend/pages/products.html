@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - AffiliateHub</title>
+  <meta name="description" content="Browse all products">
+  
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/layout.css">
+  <link rel="stylesheet" href="/components/navbar/navbar.css">
+  <link rel="stylesheet" href="/components/footer/footer.css">
+  <link rel="stylesheet" href="/components/ui/button/button.css">
+  <link rel="stylesheet" href="/components/ui/card/card.css">
+  <link rel="stylesheet" href="/components/ui/input/input.css">
+  <link rel="stylesheet" href="/components/ui/product-card/product-card.css">
+  <link rel="stylesheet" href="/components/ui/loader/loader.css">
+  <link rel="stylesheet" href="/pages/products.css">
+</head>
+<body class="page">
+  <header class="page-header" id="navbar-container"></header>
+  
+  <main class="page-content">
+    <div class="products-page container">
+      <aside class="filters-sidebar">
+        <h2 class="filters-title">Filters</h2>
+        
+        <div class="filter-group">
+          <label class="filter-label" for="category-filter">Category</label>
+          <select class="input" id="category-filter">
+            <option value="">All Categories</option>
+          </select>
+        </div>
+        
+        <div class="filter-group">
+          <label class="filter-label" for="price-filter">Price Range</label>
+          <select class="input" id="price-filter">
+            <option value="">Any Price</option>
+            <option value="0-500">Under ₹500</option>
+            <option value="500-1000">₹500 - ₹1000</option>
+            <option value="1000-5000">₹1000 - ₹5000</option>
+            <option value="5000+">Above ₹5000</option>
+          </select>
+        </div>
+        
+        <div class="filter-group">
+          <label class="filter-label" for="sort-filter">Sort By</label>
+          <select class="input" id="sort-filter">
+            <option value="">Relevance</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Rating: High to Low</option>
+          </select>
+        </div>
+      </aside>
+      
+      <section class="products-main">
+        <div class="products-header">
+          <h1 class="products-title" id="products-title">All Products</h1>
+          <p class="products-count" id="products-count"></p>
+        </div>
+        
+        <div class="products-grid" id="products-grid">
+          <div class="loader">
+            <div class="loader-spinner"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  
+  <footer class="page-footer" id="footer-container"></footer>
+  
+  <script type="module" src="/utils/layout.js"></script>
+  <script type="module" src="/pages/products.js"></script>
+</body>
+</html>

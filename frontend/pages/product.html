@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - AffiliateHub</title>
+  <meta name="description" content="Product details and deals">
+  
+  <link rel="stylesheet" href="/styles/variables.css">
+  <link rel="stylesheet" href="/styles/base.css">
+  <link rel="stylesheet" href="/styles/layout.css">
+  <link rel="stylesheet" href="/components/navbar/navbar.css">
+  <link rel="stylesheet" href="/components/footer/footer.css">
+  <link rel="stylesheet" href="/components/ui/button/button.css">
+  <link rel="stylesheet" href="/components/ui/badge/badge.css">
+  <link rel="stylesheet" href="/components/ui/loader/loader.css">
+  <link rel="stylesheet" href="/pages/product.css">
+</head>
+<body class="page">
+  <header class="page-header" id="navbar-container"></header>
+  
+  <main class="page-content">
+    <div class="product-detail container" id="product-detail">
+      <div class="product-detail-loading">
+        <div class="skeleton skeleton-title" style="width:60%;height:2rem;margin-bottom:1rem;"></div>
+        <div class="skeleton skeleton-text" style="width:40%;height:1.5rem;"></div>
+        <div class="skeleton skeleton-image" style="aspect-ratio:1;max-width:400px;margin:2rem 0;"></div>
+      </div>
+    </div>
+  </main>
+  
+  <footer class="page-footer" id="footer-container"></footer>
+  
+  <script type="module" src="/utils/layout.js"></script>
+  <script type="module" src="/pages/product.js"></script>
+</body>
+</html>

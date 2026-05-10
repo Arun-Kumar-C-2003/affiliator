@@ -1,0 +1,4 @@
+class Config:
+    DEBUG = True
+    MONGO_URI = "mongodb://localhost:27017/mydatabase"
+    SECRET_KEY = "mysecretkey"

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AffiliateHub - Find the Best Deals</title>
+  <meta name="description" content="Discover top deals across Amazon, Flipkart, Meesho, and more.">
+  
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/variables.css">
+  <link rel="stylesheet" href="../styles/layout.css">
+  <link rel="stylesheet" href="../components/styles.css">
+  <link rel="stylesheet" href="../components/footer.css">
+  <link rel="stylesheet" href="/components/ui/button/button.css">
+  <link rel="stylesheet" href="/components/ui/card/card.css">
+  <link rel="stylesheet" href="/components/ui/product-card/product-card.css">
+  <link rel="stylesheet" href="/components/ui/loader/loader.css">
+  <link rel="stylesheet" href="/pages/index.css">
+</head>
+<body class="page">
+  <header class="page-header" id="navbar-container"></header>
+  
+  <main class="page-content">
+    <section class="hero">
+      <div class="hero-content container">
+        <h1 class="hero-title">Find the Best Deals on Top Platforms</h1>
+        <p class="hero-subtitle">Compare prices across Amazon, Flipkart, Meesho, and more</p>
+        
+        <div class="hero-search">
+          <input type="search" class="input input-search hero-search-input" placeholder="Search products, categories..." id="hero-search-input">
+          <button class="btn btn-primary hero-search-btn" id="hero-search-btn">Search</button>
+        </div>
+      </div>
+    </section>
+    
+    <section class="categories-section container">
+      <h2 class="section-title">Browse Categories</h2>
+      <div class="categories-grid" id="categories-grid">
+        <div class="loader">
+          <div class="loader-spinner"></div>
+        </div>
+      </div>
+    </section>
+    
+    <section class="products-section container">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="products-grid" id="products-grid">
+        <div class="loader">
+          <div class="loader-spinner"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="page-footer" id="footer-container"></footer>
+  
+  <script type="module" src="/utils/layout.js"></script>
+  <script type="module" src="/pages/index.js"></script>
+</body>
+</html>
